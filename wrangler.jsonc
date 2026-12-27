@@ -1,0 +1,14 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "assets": {
+        "directory": "build"
+    },
+    "compatibility_date": "2026-12-27",
+    "compatibility_flags": [
+        "nodejs_compat"
+    ],
+    "name": "glimmer",
+    "observability": {
+        "enabled": true
+    }
+}
